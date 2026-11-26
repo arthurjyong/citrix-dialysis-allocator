@@ -18,7 +18,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 595.32 841.92] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 7 0 R >>
 endobj
 7 0 obj
-<< /Length 5199 >>
+<< /Length 5134 >>
 stream
 BT /F2 9 Tf 1 0 0 1 36.00 799.92 Tm (SYNTHETIC SAMPLE) Tj ET
 BT /F2 13 Tf 1 0 0 1 36.00 782.92 Tm (HAEMODIALYSIS CENTRE ORDER FORM) Tj ET
@@ -89,12 +89,11 @@ BT /F1 9 Tf 1 0 0 1 420.00 321.92 Tm (Fixed NA+ conc \(mmol/L\) : 135) Tj ET
 BT /F1 9 Tf 1 0 0 1 36.00 308.92 Tm (QD \(ml/min\) : 400) Tj ET
 BT /F1 9 Tf 1 0 0 1 420.00 308.92 Tm (Dialysate Temperature : 36.5) Tj ET
 BT /F1 9 Tf 1 0 0 1 36.00 295.92 Tm (Additional Remarks / Instructions: pending TDC insertion this morning) Tj ET
-BT /F1 9 Tf 1 0 0 1 186.00 282.92 Tm (AM slot if possible) Tj ET
-BT /F1 9 Tf 1 0 0 1 36.00 269.92 Tm (Special Notes: Synthetic sample, not a real order.) Tj ET
-BT /F1 9 Tf 1 0 0 1 36.00 256.92 Tm (DIABETIC :) Tj ET
-BT /F2 9 Tf 1 0 0 1 36.00 243.92 Tm (Scheduled Radiology Orders) Tj ET
-0.4 w 36.00 240.92 m 559.32 240.92 l S
-BT /F1 9 Tf 1 0 0 1 36.00 226.92 Tm (Page 1 of 1) Tj ET
+BT /F1 9 Tf 1 0 0 1 36.00 282.92 Tm (Special Notes: Synthetic sample, not a real order.) Tj ET
+BT /F1 9 Tf 1 0 0 1 36.00 269.92 Tm (DIABETIC :) Tj ET
+BT /F2 9 Tf 1 0 0 1 36.00 256.92 Tm (Scheduled Radiology Orders) Tj ET
+0.4 w 36.00 253.92 m 559.32 253.92 l S
+BT /F1 9 Tf 1 0 0 1 36.00 239.92 Tm (Page 1 of 1) Tj ET
 endstream
 endobj
 xref
@@ -110,5 +109,5 @@ xref
 trailer
 << /Size 8 /Root 1 0 R /Info 5 0 R >>
 startxref
-5816
+5751
 %%EOF

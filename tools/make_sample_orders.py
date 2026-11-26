@@ -240,7 +240,10 @@ def remarks_for(rng):
     pool = [REMARKS_EARLIER, REMARKS_LATER, REMARKS_PLAIN, REMARKS_PLAIN]
     wanted = weighted(rng, [(0, 40), (1, 45), (2, 15)])
     picked = rng.sample(pool[:3], wanted)
-    return [rng.choice(group) for group in picked]
+    chosen = [rng.choice(group) for group in picked]
+    if any(text in REMARKS_LATER for text in chosen):
+        chosen = [text for text in chosen if text not in REMARKS_EARLIER]
+    return chosen
 
 
 def scans_for(rng, day):
